@@ -1,0 +1,86 @@
+.item-child1 {
+
+width: 100px;
+height: 1159px;
+background: #EDE13B;
+}
+.item-child2 {
+
+width: 100px;
+height: 1159px;
+background: #8EDB41;
+
+}
+.item-child3 {
+width: 100px;
+height: 1159px;
+background: #6BD279;
+
+}
+
+.item-child4 {
+width: 100px;
+height: 1159px;
+background: #2FAFB8;
+}
+
+.item-child5 {
+width: 100px;
+height: 1159px;
+background: #308AD6;
+}
+
+.item-child6 {
+width: 100px;
+height: 1159px;
+background: #6071C3;
+}
+
+.item-child7 {
+width: 100px;
+height: 1159px;
+background: #735EA2;
+}
+
+.item-child8 {
+width: 100px;
+height: 1159px;
+background: #896697;
+}
+
+.item-child9 {
+width: 100px;
+height: 1159px;
+background: #CF6878;
+}
+
+.item-child10 {
+width: 100px;
+height: 1159px;
+background: #F06761;
+}
+
+
+.item-child11 {
+width: 100px;
+height: 1159px;
+background: #F88900;
+}
+
+
+.item-child12 {
+width: 100px;
+height: 1159px;
+background: #FAC63E;
+}
+
+
+
+.item-parent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     padding-top: 24px;
+    padding-bottom: 24px;
+
+}

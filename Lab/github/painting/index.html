@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Painting Assignment</title>
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #fdfbfb;
+        }
+
+        .canvas {
+            width: 600px;
+            height: 600px;
+            position: relative;
+            background-color: rgb(251, 194, 235);
+            border: 14px solid #372b1e;
+            overflow: hidden; 
+        }
+
+        .mc-sign {
+            width: 300px;
+            height: 150px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-image: url('brother.png'); 
+            background-size: contain;     
+            background-repeat: no-repeat;  
+            background-position: center;  
+            image-rendering: pixelated;
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transition: opacity 0.2s ease-in-out; 
+            z-index: 999;
+        }
+
+        .canvas:hover .mc-sign {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .box {
+            position: absolute;
+        }
+
+        .purple {
+            background-color: rgb(92, 37, 141);
+        }
+
+        .green {
+            background-color: rgb(0, 176, 96);
+        }
+
+        .pink {
+            background-color: rgb(255, 0, 127);
+        }
+
+        .light-pink {
+            background-color: rgb(251, 194, 235);
+        }
+
+        .corner-tl-1 { width: 45px; height: 105px; top: 0; left: 0; }
+        .corner-tl-2 { width: 90px; height: 45px; top: 0; left: 0; }
+        .corner-tr-1 { width: 105px; height: 75px; top: 0; left: 495px; }
+        .corner-tr-2 { width: 305px; height: 30px; top: 0; left: 295px; } 
+
+        .g-top-left { width: 45px; height: 60px; top: 45px; left: 45px; }
+        .g-top { width: 330px; height: 375px; top: 15px; left: 90px; }
+        .g-top-right { width: 75px; height: 105px; top: 75px; left: 420px; }
+        .g-right-mid { width: 45px; height: 120px; top: 180px; left: 530px; }
+        .g-left-lower { width: 405px; height: 120px; top: 315px; left: 35px; }
+        .g-left-lower-2 { width: 105px; height: 120px; top: 215px; left: 35px; }
+        .g-left-lower-3 { width: 205px; height: 80px; top: 215px; left: 0px; }
+        .g-bottom-left { width: 180px; height: 85px; top: 465px; left: 120px; }
+
+        .p-top { width: 175px; height: 155px; top: 140px; left: 275px; }
+        .p-right { width: 75px; height: 215px; top: 195px; left: 430px; }
+        .p-bottom-right { width: 220px; height: 160px; top: 375px; left: 265px; }
+        .p-bottom-right-2 { width: 220px; height: 90px; top: 350px; left: 335px; }
+        .p-bottom { width: 165px; height: 55px; top: 525px; left: 150px; }
+
+        .core-main { width: 215px; height: 160px; top: 245px; left: 160px; }
+        .core-top { width: 90px; height: 50px; top: 195px; left: 220px; }
+
+        .center-dot { width: 40px; height: 40px; top: 300px; left: 242px; }
+    </style>
+</head>
+
+<body>
+
+
+    <div class="canvas">
+        
+
+        <div class="mc-sign"></div>
+
+
+        <div class="box purple corner-tl-1"></div>
+        <div class="box purple corner-tl-2"></div>
+        <div class="box purple corner-tr-1"></div>
+        <div class="box purple corner-tr-2"></div>
+
+  
+        <div class="box green g-top-left"></div>
+        <div class="box green g-top"></div>
+        <div class="box green g-top-right"></div>
+        <div class="box green g-right-mid"></div>
+        <div class="box green g-left-lower"></div>
+        <div class="box green g-bottom-left"></div>
+        <div class="box green g-left-lower-2"></div>
+        <div class="box green g-left-lower-3"></div>
+
+
+        <div class="box pink p-top"></div>
+        <div class="box pink p-right"></div>
+        <div class="box pink p-bottom-right"></div>
+        <div class="box pink p-bottom-right-2"></div>
+        <div class="box pink p-bottom"></div>
+
+
+        <div class="box purple core-main"></div>
+        <div class="box purple core-top"></div>
+
+
+        <div class="box light-pink center-dot"></div>
+
+    </div>
+
+
+</body>
+
+</html>

@@ -1,0 +1,33 @@
+.item-child {
+display: flex;
+    background-color: rgb(186, 206, 220);
+    height: 200px;
+    width: 200px;
+    color: aliceblue;
+    margin-bottom: 24px;
+    margin: 4px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex: 1;
+        transition: all;
+    transition-duration: 300ms;
+    transition-timing-function: ease-in-out;
+} 
+
+.item-child:hover {
+    flex:2;
+    transition: all;
+    transition-duration: 300ms;
+    transition-timing-function: ease-in-out;
+}
+
+.item-parent {
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     padding-top: 24px;
+    padding-bottom: 24px;
+}

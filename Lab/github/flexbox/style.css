@@ -1,0 +1,74 @@
+
+.static {
+    height: 64px;
+    margin-bottom: 8px;
+    width:300px;
+    background-color:darkgray;
+    font-size: 30px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding-top: 16px;
+    text-align:  center;
+    position: relative;
+}
+
+.Relative {
+     height: 64px;
+    margin-bottom: 8px;
+background-color: bisque;
+color: blueviolet;
+    font-size: 30px;
+     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+position: relative;
+ padding-top: 12px;
+    text-align:  center;
+top:50px;
+left:50px;
+
+}
+
+.Absolute {
+    height: 12px;
+    width: 100%;
+    margin-bottom: 8px;
+    background-color:aqua;
+    font-size: 36px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding-top: 12px;
+    position: absolute;
+    top: 50px;
+    left:50px;
+
+    
+}
+
+.fixed {
+    height: 64px;
+    margin-bottom: 8px;
+    bottom: 5px;
+    left:5px;
+    background-color:rgb(57, 140, 203);
+    font-size: 30px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding-top: 16px;
+    text-align:end;
+    position: fixed;
+}
+
+.scroll{
+    background-color: rgb(246, 192, 246);
+    height: 300vh;
+    width: 100vw;
+  
+
+}
+
+
+.sticky {
+    background-color: rgb(25, 185, 233);
+    position: sticky;
+ font-size: 30px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    top: 0px;
+}
+
+
