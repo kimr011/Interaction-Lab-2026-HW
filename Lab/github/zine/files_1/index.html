@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Émergent Magazine — The Contemporary Artists’ Magazine</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<header class="bar" id="top">
+  <a href="#" onclick="showHome(); window.scrollTo(0, 0); return false;">Émergent Magazine</a>
+  <a href="#article" onclick="showHome()">Article</a>
+  <a href="#interviews" onclick="showHome()">Interviews</a>
+  <button class="info-btn" onclick="toggleInfo()">i</button>
+</header>
+
+
+<section class="about" id="about" hidden>
+  <p>Émergent is a magazine written by and for contemporary artists. Each issue gathers essays, conversations and portfolios in one printed volume.</p>
+</section>
+
+
+<main id="home">
+  <h1 class="title">The Contemporary Artists’<br>Magazine: Issue <em>16</em></h1>
+
+  <div class="hero">
+    <img src="default.jpeg" alt="Main photo" onerror="this.style.display='none'">
+  </div>
+
+
+  <ul class="index" id="contents"></ul>
+
+  <section class="block" id="article">
+    <h2>Article</h2>
+    <ul class="list" id="articleList"></ul>
+  </section>
+
+  <section class="block" id="interviews">
+    <h2>Interviews</h2>
+    <ul class="list" id="interviewList"></ul>
+  </section>
+
+  <section class="block">
+    <h2>Issue Sixteen: Recommendation</h2>
+   <div class="grid">
+  <div class="tile"><img src="Scan 39.jpeg" alt=""></div>
+  <div class="tile"><img src="Scan 45.jpeg" alt=""></div>
+</div>
+    <ul class="index small" id="issueContents"></ul>
+  </section>
+</main>
+
+<!-- 인터뷰 페이지 (이름을 누르면 나옴) -->
+<main id="artist" style="display: none;">
+  <div class="artist-head">
+    <h2 id="artistName"></h2>
+    <span class="pg" id="artistPage"></span>
+  </div>
+
+  <div class="plate">
+    <div class="matte">
+      <img id="artistImg" alt="Artwork" onerror="this.style.display='none'">
+    </div>
+    <p class="caption" id="artistCaption"></p>
+  </div>
+
+  <div class="interview" id="artistText"></div>
+</main>
+
+<footer class="foot">
+  <span>Émergent Magazine</span>
+  <a href="mailto:hello@emergent.example">info@emergentmag.com</a>
+  <a href="#top">Back to top</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
