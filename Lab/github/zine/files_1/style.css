@@ -4,7 +4,7 @@
   --ink: #000;           
   --accent: #c4439a;     
   --pad: 12px;
-  --text-w: 1100px;       /* 작가 설명 + 인터뷰 글 상자의 가로 크기 (둘이 항상 같음) */
+  --text-w: 1100px;       
   --bar-h: clamp(50px, 4.2vw, 66px);
   --sans: "Inter Tight", "Helvetica Neue", Arial, sans-serif;
   --helv: "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -40,7 +40,6 @@ em, .pg { font-family: var(--serif); font-style: italic; font-weight: 400; lette
 .title { font-weight: 400; font-size: clamp(52px, 9vw, 92px); line-height: .92; margin: 8px var(--pad) 8px; }
 .title em { font-size: 1.04em; }
 
-/* 홈 큰 사진: 세로 길이 = height / 좌우 여백 = margin 의 25px / 제목과의 간격 = margin 의 28px */
 .hero { margin: 28px 25px 0; height: 400px; position: relative; overflow: hidden; background: #8d8478; }
 .hero img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; display: block; }
 
@@ -71,35 +70,34 @@ em, .pg { font-family: var(--serif); font-style: italic; font-weight: 400; lette
 .artist-head .pg { font-size: clamp(40px, 6vw, 88px); margin-right: 18%; }
 
 .plate { margin: 0; padding: 0 var(--pad); color: var(--accent); }
-/* 회색 박스: 좌우 여백은 크게, 위아래 여백은 아주 좁게 (padding: 위아래 좌우) */
 .matte { background: #d9d9d9; margin-left: 18%; width: 50%; padding: 1% 4.5%; }
 .matte img { width: 100%; height: auto; display: block; }
 .caption { font-size: clamp(35px, 1.4vw, 50px); line-height: 1.02; max-width: 36ch; margin: 4px 0 0; letter-spacing: -0.015em; }
 .caption em { font-size: 1.08em; }
 
 
-/* 작가 설명 (가로 크기 = --text-w) */
 .bio {
   font: 400 clamp(22px, 2.5vw, 36px)/1.08 var(--helv); letter-spacing: -0.02em;
   padding: 0 var(--pad); margin: clamp(24px, 4vw, 56px) 0 0; max-width: var(--text-w);
 }
 .bio p { margin: 0 0 .7em; }
 
-/* "Interview by ..." : 왼쪽은 크게 비우고, 단어들이 오른쪽 끝까지 퍼짐 */
+/* 비어 있는 제목 자리는 안 보이게 */
+.by:empty { display: none; }
+
+
 .by {
-  display: flex; justify-content: space-between; gap: 0 .5em;
-  margin: clamp(60px, 9vw, 140px) var(--pad) clamp(36px, 5vw, 72px) 18%;
+  display: flex; justify-content: space-between; gap: 0 .1em;
+  margin: clamp(6px, 9vw, 140px) var(--pad) clamp(36px, 5vw, 22px) 18%;
   font: italic 400 clamp(40px, 6vw, 96px)/1 var(--serif); color: var(--accent);
 }
 
-/* 인터뷰 (가로 크기 = 작가 설명과 똑같이 --text-w, 왼쪽 정렬)
-   질문 = 세리프 이탤릭 + 시그니처 색 / 답변 = 샌즈 + 검정 */
+/* 제목이 bio "위"에 올 때 (label + labelTop 사용): 위 간격(margin-top) / 아래 간격(margin-bottom) / 글자 크기(font-size) */
+.by-top { margin-top: 28px; margin-bottom: 0; font-size: clamp(26px, 3.4vw, 54px); }
+
 .qa { padding: 0 var(--pad); max-width: var(--text-w); margin-bottom: clamp(40px, 6vw, 100px); }
-.qa-item { border-top: 2px solid var(--ink); padding: 14px 0 clamp(36px, 5vw, 72px); }
-/* 질문: 글자 크기 = font 줄의 clamp(최소, 비율, 최대) / 줄 간격(leading) = "/" 뒤 숫자 (클수록 넓음)
-   margin 맨 아래 값(1.1em) = 질문과 답변 사이 간격 (엔터 한 번 친 정도) */
+.qa-item { border-top: 2px solid var(--ink); padding: 4px 0 clamp(36px, 5vw, 72px); }
 .qa .q { margin: 0 0 1.1em; font: italic 400 clamp(26px, 2.9vw, 46px)/1.12 var(--serif); letter-spacing: -0.01em; color: var(--accent); }
-/* 답변: margin-left = 오른쪽 들여쓰기 (탭 한 번 정도). 0 으로 하면 들여쓰기 없음 */
 .qa .a { margin-left: 3em; font: 400 clamp(20px, 2.2vw, 32px)/1.22 var(--helv); letter-spacing: -0.02em; }
 .qa .a p { margin: 0 0 .7em; }
 
